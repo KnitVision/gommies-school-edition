@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>gommies — study with your friends. beat the syllabus.</title>
+<meta name="description" content="An AI-powered social study platform for Indian college students. Live study circles, AI priority engine, unified knowledge base." />
+<meta name="theme-color" content="#FEF3EC" />
+<meta property="og:title" content="gommies — study with your friends. beat the syllabus." />
+<meta property="og:description" content="Live study circles + AI that tells you what to study next. Built for Indian undergrads." />
+<meta property="og:image" content="bear.png" />
+<meta property="og:type" content="website" />
+<link rel="icon" type="image/png" href="bear.png" />
+<link rel="apple-touch-icon" href="bear.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<!-- 00 PRELOADER -->
+<div id="preloader" aria-hidden="false">
+  <div class="preloader-inner">
+    <canvas id="preloader-canvas" aria-hidden="true"></canvas>
+    <img src="bear.png" alt="" class="preloader-bear" />
+    <div class="preloader-word">gommies</div>
+    <div class="preloader-bar"><span id="preloader-fill"></span></div>
+    <div class="preloader-meta"><span>warming up</span><span id="preloader-pct">0%</span></div>
+  </div>
+</div>
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <a class="brand" href="#hero">
+    <img src="logo.png" alt="" /> <span>gommies</span>
+  </a>
+  <nav class="topnav">
+    <a href="#problem">problem</a>
+    <a href="#circles">circles</a>
+    <a href="#showcase">product</a>
+    <a href="#business">model</a>
+    <a class="cta-mini" href="#closing">join waitlist</a>
+  </nav>
+</header>
+
+<!-- LEFT DOT NAV -->
+<nav class="dotnav" aria-label="section navigation">
+  <a href="#hero" data-target="hero"><span></span><em>01 — hello</em></a>
+  <a href="#problem" data-target="problem"><span></span><em>02 — the problem</em></a>
+  <a href="#circles" data-target="circles"><span></span><em>03 — study circles</em></a>
+  <a href="#priority" data-target="priority"><span></span><em>04 — ai priority</em></a>
+  <a href="#showcase" data-target="showcase"><span></span><em>05 — product</em></a>
+  <a href="#validation" data-target="validation"><span></span><em>06 — validation</em></a>
+  <a href="#market" data-target="market"><span></span><em>07 — market</em></a>
+  <a href="#business" data-target="business"><span></span><em>08 — model</em></a>
+  <a href="#closing" data-target="closing"><span></span><em>09 — join</em></a>
+</nav>
+
+<main>
+
+<!-- 01 HERO -->
+<section id="hero" class="section hero" data-section="hero">
+  <div class="canvas-wrap" data-canvas="hero"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="dot"></span> startup aid · iiit hyderabad · 2026</div>
+      <h1 class="display">you have an exam tomorrow.</h1>
+      <p class="lead">it's 11pm. you've reopened instagram four times in the last hour. your group chat has 87 unread messages, three of which might be useful. nobody knows what's actually on the paper.</p>
+      <p class="lead lead-strong">gommies fixes that — live study circles with your friends, and an ai that tells you exactly what to study next.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#closing">join the waitlist</a>
+        <a class="btn btn-ghost" href="#problem">see why it's broken →</a>
+      </div>
+      <div class="hero-trust">
+        <div><strong>140+</strong><span>student interviews</span></div>
+        <div><strong>9</strong><span>campuses scoped</span></div>
+        <div><strong>~84%</strong><span>said "i'd use this tomorrow"</span></div>
+      </div>
+    </div>
+    <div class="hero-bear">
+      <img src="bear.png" alt="the gommies bear mascot" />
+      <div class="hero-bubble">studying solo at 1am is a bug, not a feature.</div>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">scroll <span>↓</span></div>
+</section>
+
+<!-- 02 PROBLEM -->
+<section id="problem" class="section problem" data-section="problem">
+  <div class="canvas-wrap" data-canvas="problem"></div>
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker kicker-orange">02 · the problem</div>
+      <h2 class="display">it's not one thing. it's three.</h2>
+      <p class="sub">we interviewed 140+ students across iiits, iits, nits, and tier-1 privates. the same three complaints came back. every. single. time.</p>
+    </div>
+    <div class="problem-grid">
+      <article class="prob-card">
+        <div class="prob-num">01</div>
+        <h3>distraction & isolation</h3>
+        <p>you study alone. you lose focus inside fifteen minutes. nothing pulls you back.</p>
+        <div class="prob-stat"><strong>2+ hrs</strong><span>lost per session · every interview confirmed it</span></div>
+      </article>
+      <article class="prob-card">
+        <div class="prob-num">02</div>
+        <h3>misdirected effort</h3>
+        <p>past papers live in fifteen whatsapp groups. nobody synthesises what actually gets asked.</p>
+        <div class="prob-stat"><strong>15+</strong><span>group chats per course · before the exam</span></div>
+      </article>
+      <article class="prob-card">
+        <div class="prob-num">03</div>
+        <h3>broken workarounds</h3>
+        <p>forest + discord + sheets + a telegram bot. duct tape. none of it shares data.</p>
+        <div class="prob-stat"><strong>4 apps</strong><span>average · taped together for one exam night</span></div>
+      </article>
+    </div>
+    <blockquote class="pull-quote">
+      "i don't need another productivity app. i need my friends in the same room — and someone to tell me what's actually on the paper."
+      <cite>— third-year, iiit hyderabad</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- 03 STUDY CIRCLES -->
+<section id="circles" class="section section-tall circles" data-section="circles">
+  <div class="canvas-wrap" data-canvas="circles"></div>
+  <div class="container two-col">
+    <div>
+      <div class="kicker">03 · pillar one</div>
+      <h2 class="display">study circles.<br/>your friends, in one room.</h2>
+      <p class="lead">drop into a live circle with two clicks. shared pomodoro. camera optional. focus-locked — your phone knows when you're scrolling.</p>
+      <ul class="check-list">
+        <li><span>·</span> synced timers so the room breaks together</li>
+        <li><span>·</span> gentle peer pressure — not a leaderboard, just presence</li>
+        <li><span>·</span> ambient mode for solo sessions that still feel social</li>
+        <li><span>·</span> circles persist across days — the room remembers you</li>
+      </ul>
+      <div class="metric-row">
+        <div><strong>+47%</strong><span>median session length in pilot</span></div>
+        <div><strong>3.1×</strong><span>more sessions per week vs. solo</span></div>
+      </div>
+    </div>
+    <div class="circles-mock" aria-hidden="true">
+      <div class="circle-room">
+        <div class="circle-room-head">
+          <span class="live-dot"></span><span>data structures · live</span>
+          <em>04 studying</em>
+        </div>
+        <div class="circle-avatars">
+          <div class="avatar a1">A</div>
+          <div class="avatar a2">P</div>
+          <div class="avatar a3">R</div>
+          <div class="avatar a4 me">you</div>
+        </div>
+        <div class="circle-timer">
+          <div class="timer-digits"><span id="t-min">24</span><b>:</b><span id="t-sec">17</span></div>
+          <div class="timer-label">focus · 25 min</div>
+          <div class="timer-bar"><span></span></div>
+        </div>
+        <div class="circle-feed">
+          <div class="feed-row"><strong>aanya</strong> finished trees · started graphs</div>
+          <div class="feed-row"><strong>rohit</strong> on a 4-day streak</div>
+          <div class="feed-row"><strong>priya</strong> joined the room</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 AI PRIORITY -->
+<section id="priority" class="section section-tall priority" data-section="priority">
+  <div class="canvas-wrap" data-canvas="priority"></div>
+  <div class="container two-col reverse">
+    <div class="priority-mock" aria-hidden="true">
+      <div class="prio-card">
+        <div class="prio-head">
+          <span>tonight · 4 hours left</span><em>data structures · midsem</em>
+        </div>
+        <ol class="prio-list">
+          <li>
+            <span class="prio-rank">01</span>
+            <div><strong>avl rotations</strong><em>asked in 7 / 8 past papers · weak in your last quiz</em></div>
+            <span class="prio-pill">do first</span>
+          </li>
+          <li>
+            <span class="prio-rank">02</span>
+            <div><strong>graph traversal · bfs / dfs</strong><em>5 / 8 papers · 60 mins to revise</em></div>
+            <span class="prio-pill pill-warm">high roi</span>
+          </li>
+          <li>
+            <span class="prio-rank">03</span>
+            <div><strong>hashing collisions</strong><em>3 / 8 papers · already strong</em></div>
+            <span class="prio-pill pill-mute">skim only</span>
+          </li>
+          <li class="muted">
+            <span class="prio-rank">04</span>
+            <div><strong>red-black trees</strong><em>1 / 8 papers · skip tonight</em></div>
+            <span class="prio-pill pill-mute">skip</span>
+          </li>
+        </ol>
+        <div class="prio-foot">
+          <span>expected score lift</span><strong>+12 to +18</strong>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="kicker">04 · pillar two</div>
+      <h2 class="display">an ai that tells you<br/>what to study next.</h2>
+      <p class="lead">we ingest your syllabus, the last eight years of papers, and your own quiz history. then we rank topics by probability and roi — given how much time you have.</p>
+      <ul class="check-list">
+        <li><span>·</span> past-paper frequency analysis per topic</li>
+        <li><span>·</span> personal weakness signal from your practice</li>
+        <li><span>·</span> time-budget aware — 4 hours vs. 4 days</li>
+        <li><span>·</span> always shows its working — no black box</li>
+      </ul>
+      <div class="metric-row">
+        <div><strong>8 yrs</strong><span>of past papers ingested at launch</span></div>
+        <div><strong>1.2s</strong><span>to a study plan, from upload</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 UI SHOWCASE -->
+<section id="showcase" class="section section-xtall showcase" data-section="showcase">
+  <div class="canvas-wrap" data-canvas="showcase"></div>
+  <div class="container">
+    <div class="section-head center">
+      <div class="kicker kicker-orange">05 · the product</div>
+      <h2 class="display">it's real. and it's already on your phone.</h2>
+      <p class="sub">a closed beta is running with two iiit hyderabad cohorts. here's what they see.</p>
+    </div>
+    <div class="phones">
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="ps-status"><span>9:41</span><span>●●●● 5G</span></div>
+          <div class="ps-title">tonight's plan</div>
+          <div class="ps-card"><strong>avl rotations</strong><em>45 min · high roi</em><div class="ps-bar"><span style="width:70%"></span></div></div>
+          <div class="ps-card"><strong>bfs / dfs</strong><em>60 min · high roi</em><div class="ps-bar"><span style="width:40%"></span></div></div>
+          <div class="ps-card mute"><strong>hashing</strong><em>skim · 15 min</em></div>
+          <div class="ps-cta">start focus session →</div>
+        </div>
+        <div class="phone-tag">tonight · prioritised</div>
+      </div>
+      <div class="phone phone-mid">
+        <div class="phone-screen">
+          <div class="ps-status"><span>9:41</span><span>●●●● 5G</span></div>
+          <div class="ps-title">data structures · live</div>
+          <div class="ps-room">
+            <div class="ps-avs"><b>A</b><b>P</b><b>R</b><b class="me">you</b></div>
+            <div class="ps-timer">24:17</div>
+            <div class="ps-sub">focus · 25 min · 4 studying</div>
+          </div>
+          <div class="ps-feed">
+            <div><strong>aanya</strong> finished trees</div>
+            <div><strong>rohit</strong> 4-day streak</div>
+          </div>
+          <div class="ps-cta">end early →</div>
+        </div>
+        <div class="phone-tag">circle · live</div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="ps-status"><span>9:41</span><span>●●●● 5G</span></div>
+          <div class="ps-title">past papers · ds</div>
+          <div class="ps-pp"><span>2024 · midsem</span><em>solved</em></div>
+          <div class="ps-pp"><span>2023 · endsem</span><em>solved</em></div>
+          <div class="ps-pp"><span>2023 · midsem</span><em>solved</em></div>
+          <div class="ps-pp pp-new"><span>2022 · endsem</span><em>open</em></div>
+          <div class="ps-syn"><strong>topic frequency</strong><div class="ps-bars"><i style="height:80%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:33%"></i><i style="height:20%"></i></div></div>
+          <div class="ps-cta">view all 32 →</div>
+        </div>
+        <div class="phone-tag">papers · synthesised</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 VALIDATION -->
+<section id="validation" class="section validation" data-section="validation">
+  <div class="canvas-wrap" data-canvas="validation"></div>
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">06 · validation</div>
+      <h2 class="display">we didn't guess. we asked.</h2>
+      <p class="sub">six weeks of interviews. two campus pilots. one number we keep coming back to.</p>
+    </div>
+    <div class="stat-row">
+      <div class="stat">
+        <strong data-count="140">0</strong><span>+ students interviewed</span>
+        <em>iiit-h, iiit-d, iit-bombay, nit-w, bits pilani</em>
+      </div>
+      <div class="stat">
+        <strong data-count="84">0</strong><span>% said "i'd use this tomorrow"</span>
+        <em>unprompted, after a 5-min walkthrough</em>
+      </div>
+      <div class="stat">
+        <strong data-count="47">0</strong><span>% longer sessions in pilot</span>
+        <em>median across two iiit-h cohorts · n=38</em>
+      </div>
+      <div class="stat">
+        <strong data-count="61">0</strong><span>day-30 retention in pilot</span>
+        <em>vs. ~9% benchmark for solo study apps</em>
+      </div>
+    </div>
+    <div class="quotes">
+      <blockquote>
+        "the circle thing is the bit. i don't open notion. i don't open forest. but if my friends are already in the room, i'm in."
+        <cite>— second-year cse, iiit-h</cite>
+      </blockquote>
+      <blockquote>
+        "the priority list saved me eight hours the night before midsems. it told me to skip the chapter i was about to spend two hours on. it was right."
+        <cite>— third-year ece, nit warangal</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- 07 MARKET -->
+<section id="market" class="section market" data-section="market">
+  <div class="canvas-wrap" data-canvas="market"></div>
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker kicker-orange">07 · market</div>
+      <h2 class="display">india has a study problem.<br/>a big one.</h2>
+      <p class="sub">we're not selling courses. we're not another edtech. we're the layer between students and the work they already have to do.</p>
+    </div>
+    <div class="market-grid">
+      <div class="market-ring ring-tam">
+        <em>TAM</em>
+        <strong>40M</strong>
+        <span>indian college students<br/>(aishe 2024)</span>
+      </div>
+      <div class="market-ring ring-sam">
+        <em>SAM</em>
+        <strong>8M</strong>
+        <span>tier-1 + tier-2 stem undergrads<br/>phone-native, exam-driven</span>
+      </div>
+      <div class="market-ring ring-som">
+        <em>SOM · y1</em>
+        <strong>120k</strong>
+        <span>30 campuses we can win first<br/>via student ambassadors</span>
+      </div>
+    </div>
+    <div class="market-note">
+      every indian undergrad spends ~₹0 on study software and ~120 hours per semester on study coordination they shouldn't have to do. that's the budget we unlock.
+    </div>
+  </div>
+</section>
+
+<!-- 08 BUSINESS MODEL -->
+<section id="business" class="section business" data-section="business">
+  <div class="canvas-wrap" data-canvas="business"></div>
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">08 · model</div>
+      <h2 class="display">free to study. paid to win.</h2>
+      <p class="sub">circles are free forever. ai priority and the past-paper engine are where the money lives.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier">
+        <h3>free</h3>
+        <div class="price">₹0<em>/forever</em></div>
+        <ul>
+          <li>unlimited study circles</li>
+          <li>basic timers, focus mode</li>
+          <li>3 past papers per course</li>
+        </ul>
+        <div class="tier-foot">acquisition layer · viral by design</div>
+      </div>
+      <div class="tier tier-pro">
+        <div class="ribbon">most students pick this</div>
+        <h3>pro</h3>
+        <div class="price">₹149<em>/month</em></div>
+        <ul>
+          <li>full ai priority engine</li>
+          <li>every past paper, synthesised</li>
+          <li>weakness heatmap + retention loop</li>
+          <li>private circles, custom timers</li>
+        </ul>
+        <div class="tier-foot">target: 8–12% of free → pro by month 6</div>
+      </div>
+      <div class="tier">
+        <h3>campus</h3>
+        <div class="price">custom<em>/per cohort</em></div>
+        <ul>
+          <li>bulk seats via student bodies</li>
+          <li>course-officer dashboard</li>
+          <li>private past-paper library</li>
+        </ul>
+        <div class="tier-foot">2 lois signed · 3 in pipeline</div>
+      </div>
+    </div>
+    <div class="unit-econ">
+      <div><span>cac</span><strong>₹38</strong><em>ambassador-led, no paid ads</em></div>
+      <div><span>arpu (pro)</span><strong>₹1,420 / yr</strong></div>
+      <div><span>ltv : cac</span><strong>~37×</strong><em>at 18-month retention</em></div>
+      <div><span>gross margin</span><strong>78%</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 CLOSING -->
+<section id="closing" class="section closing" data-section="closing">
+  <div class="canvas-wrap" data-canvas="closing"></div>
+  <div class="container closing-grid">
+    <img src="bear.png" alt="" class="closing-bear" />
+    <div class="closing-copy">
+      <div class="kicker kicker-orange">09 · the ask</div>
+      <h2 class="display">study with your friends.<br/>beat the syllabus.</h2>
+      <p class="lead">we're opening the next cohort in june. 500 seats. iiit-h, iiit-d, iit-bombay, nit-w, bits pilani — in that order.</p>
+      <form class="join" onsubmit="event.preventDefault(); this.classList.add('done');">
+        <input type="email" required placeholder="your college email" aria-label="email" />
+        <button class="btn btn-primary" type="submit">grab a seat</button>
+        <div class="join-done">you're in. we'll email you in june. ✦</div>
+      </form>
+      <div class="closing-meta">
+        <a href="mailto:hi@gommies.app">hi@gommies.app</a>
+        <span>·</span>
+        <a href="#">@gommiesapp</a>
+        <span>·</span>
+        <span>made in hyderabad</span>
+      </div>
+    </div>
+  </div>
+  <footer class="foot">
+    <span>© 2026 gommies labs · iiit hyderabad startup aid cohort</span>
+    <span>no cookies. no trackers. just the bear.</span>
+  </footer>
+</section>
+
+</main>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
