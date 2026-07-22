@@ -2,8 +2,6 @@
 
 The official single-page brand website for **Gommies** — an AI-powered social study platform for Indian students in Classes 8–12.
 
-Built from `gommies_brief.pdf` (v1.0 · IIIT Hyderabad · Startup Aid 2026).
-
 ## Stack
 
 Buildless. No bundler, no npm, no framework.

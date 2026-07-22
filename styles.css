@@ -129,9 +129,6 @@ em { font-style: normal; }
 .section-head.center .sub { margin-left: auto; margin-right: auto; }
 .kicker { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 99px; background: var(--teal-soft); color: var(--teal-deep); font-weight: 500; font-size: .78rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
 .kicker-orange { background: var(--orange-soft); color: var(--orange); }
-.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .82rem; color: var(--ink-soft); letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 20px; }
-.eyebrow .dot { width: 7px; height: 7px; background: var(--orange); border-radius: 50%; animation: pulse 1.8s ease-in-out infinite; }
-@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
 
 /* ---------- HERO ---------- */
 .hero { background: linear-gradient(180deg, var(--cream) 0%, var(--cream) 60%, var(--paper) 100%); }
