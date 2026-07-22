@@ -1,6 +1,6 @@
 # Gommies Brand Site — Repo Guide
 
-Single-page, buildless brand website for **Gommies** — AI-powered social study platform for college students.
+Single-page, buildless brand website for **Gommies** — AI-powered social study platform for Indian students in Classes 8–12.
 
 ## Stack
 - Hand-written HTML5, single `styles.css`, vanilla JS modules
